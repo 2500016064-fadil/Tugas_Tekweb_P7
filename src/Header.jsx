@@ -12,7 +12,7 @@ function Header({ theme, onToggleTheme }) {
   const major = "Sistem Informasi";
   const tagline =
     "Mahasiswa Sistem Informasi yang suka mengubah data dan ide menjadi aplikasi yang berguna.";
-  const photo = "/Salinan IMG_6074(2).jpg"; // isi path foto, mis. "/foto.jpg" (simpan di folder public/). Kosong = tampil inisial
+  const photo = `${import.meta.env.BASE_URL}Salinan%20IMG_6074(2).jpg`; // foto dari folder public/
   const openToCollab = true; // true = badge "Terbuka untuk kolaborasi" muncul
   const [isProfileFlipped, setIsProfileFlipped] = useState(false);
   const [activeSection, setActiveSection] = useState("beranda");

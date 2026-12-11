@@ -7,6 +7,7 @@
 
 function Projects() {
   // ---------- DATA (edit di sini) ----------
+  const baseUrl = import.meta.env.BASE_URL;
   const projects = [
     {
       id: 1,
@@ -42,7 +43,7 @@ function Projects() {
         "Rangkaian modul MySQL dari view, GRANT dan PRIVILEGES, sampai remote database. Pada modul terakhir, saya menyiapkan replikasi master-slave dengan Laragon bersama rekan satu tim.",
       tech: ["MySQL", "Laragon"],
       status: "akademik",
-      link: "/assets/B_2500016064_Fadhilah%20Muhammad%20Firdaus_P6.pdf",
+      link: `${baseUrl}assets/B_2500016064_Fadhilah%20Muhammad%20Firdaus_P6.pdf`,
       linkLabel: "Lihat karya",
     },
     {
@@ -82,7 +83,7 @@ function Projects() {
         "Rencana usaha kuliner mahasiswa yang mencakup riset pasar, mencari tahu perizinan, menghitung biaya, dan menyusun rencana pemasaran.",
       tech: ["Riset pasar", "Rencana usaha"],
       status: "akademik",
-      link: "/assets/CILOK%20-%20KWU.pdf",
+      link: `${baseUrl}assets/CILOK%20-%20KWU.pdf`,
       linkLabel: "Lihat karya",
     },
   ];
