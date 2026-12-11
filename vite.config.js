@@ -8,4 +8,6 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  base: '/Tugas_Tekweb_P7/', // Tambahkan baris ini
 })
+
