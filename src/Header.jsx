@@ -12,7 +12,7 @@ function Header({ theme, onToggleTheme }) {
   const major = "Sistem Informasi";
   const tagline =
     "Mahasiswa Sistem Informasi yang suka mengubah data dan ide menjadi aplikasi yang berguna.";
-  const photo = `${import.meta.env.BASE_URL}Salinan%20IMG_6074(2).jpg`; // foto dari folder public/
+  const photo = `${import.meta.env.BASE_URL}profile.jpg`; // foto dari folder public/
   const openToCollab = true; // true = badge "Terbuka untuk kolaborasi" muncul
   const [isProfileFlipped, setIsProfileFlipped] = useState(false);
   const [activeSection, setActiveSection] = useState("beranda");
@@ -144,7 +144,14 @@ function Header({ theme, onToggleTheme }) {
                 <span className="profile-face profile-front" aria-hidden={isProfileFlipped}>
                   <span className="avatar">
                     {photo ? (
-                      <img src={photo} alt={`Foto profil ${name}`} />
+                      <img
+                        src={photo}
+                        alt={`Foto profil ${name}`}
+                        onError={(event) => {
+                          event.currentTarget.style.display = "none";
+                          event.currentTarget.parentElement?.classList.add("avatar-fallback");
+                        }}
+                      />
                     ) : (
                       <span>{initials}</span>
                     )}
